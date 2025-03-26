@@ -14,3 +14,5 @@ def validate_address(addr): return len(addr) > 0  # Basic address check
 # Added error logging for failed transactions
 
 # Fixed compatibility with new chains
+
+analytics = {}  # Track usage stats
