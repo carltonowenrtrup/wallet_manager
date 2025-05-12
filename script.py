@@ -16,3 +16,5 @@ def validate_address(addr): return len(addr) > 0  # Basic address check
 # Fixed compatibility with new chains
 
 analytics = {}  # Track usage stats
+
+plugins = []  # Plugin support
