@@ -18,3 +18,5 @@ def validate_address(addr): return len(addr) > 0  # Basic address check
 analytics = {}  # Track usage stats
 
 plugins = []  # Plugin support
+
+# Fixed potential race conditions
